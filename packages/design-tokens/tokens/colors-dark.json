@@ -1,0 +1,158 @@
+{
+  "Accent": {
+    "Primary": {
+      "$type": "color",
+      "$value": "#da5013"
+    },
+    "Primary_2": {
+      "$type": "color",
+      "$value": "#f5773e"
+    },
+    "Primary_3": {
+      "$type": "color",
+      "$value": "#f8a078"
+    },
+    "Secondary": {
+      "$type": "color",
+      "$value": "#6b6f76"
+    }
+  },
+  "Agents": {
+    "Audit": {
+      "$type": "color",
+      "$value": "#00695c"
+    },
+    "Log": {
+      "$type": "color",
+      "$value": "#9333ea"
+    },
+    "meltagent": {
+      "$type": "color",
+      "$value": "#6C5CE7"
+    },
+    "RCA": {
+      "$type": "color",
+      "$value": "#6366f1"
+    },
+    "aws": {
+      "$type": "color",
+      "$value": "#e57c04"
+    },
+    "k8s": {
+      "$type": "color",
+      "$value": "#326ce5"
+    },
+    "kgraphagent": {
+      "$type": "color",
+      "$value": "#1e8449"
+    },
+    "metricagent": {
+      "$type": "color",
+      "$value": "#2e7d9a"
+    },
+    "loadbalanceragent": {
+      "$type": "color",
+      "$value": "#0963c5"
+    }
+  },
+  "Background": {
+    "Default": {
+      "$type": "color",
+      "$value": "#000000"
+    },
+    "NotificationsCenter": {
+      "$type": "color",
+      "$value": "#2b2b31"
+    },
+    "FilterChip": {
+      "$type": "color",
+      "$value": "rgba(50, 108, 229, 0.25)"
+    }
+  },
+  "Border": {
+    "Border": {
+      "$type": "color",
+      "$value": "#3c3c43"
+    },
+    "Border_2": {
+      "$type": "color",
+      "$value": "#2b2e35"
+    }
+  },
+  "Card": {
+    "Card": {
+      "$type": "color",
+      "$value": "#18181c"
+    },
+    "Card_2": {
+      "$type": "color",
+      "$value": "#222222"
+    },
+    "Card_3": {
+      "$type": "color",
+      "$value": "#363636"
+    }
+  },
+  "Icon": {
+    "Primary": {
+      "$type": "color",
+      "$value": "#faf8f6"
+    },
+    "Secondary": {
+      "$type": "color",
+      "$value": "#9a9ea4"
+    }
+  },
+  "Other": {
+    "Destructive": {
+      "$type": "color",
+      "$value": "#ff4c4c"
+    },
+    "Queued": {
+      "$type": "color",
+      "$value": "#9b8aff"
+    },
+    "Success": {
+      "$type": "color",
+      "$value": "#32d583"
+    },
+    "Success_Bg": {
+      "$type": "color",
+      "$value": "rgba(30, 132, 73, 0.20)"
+    },
+    "Success_Border": {
+      "$type": "color",
+      "$value": "rgba(30, 132, 73, 0.40)"
+    },
+    "Warning": {
+      "$type": "color",
+      "$value": "#ffb437"
+    },
+    "Info": {
+      "$type": "color",
+      "$value": "#0963c5"
+    }
+  },
+  "Text": {
+    "Button": {
+      "$type": "color",
+      "$value": "#ffffff"
+    },
+    "Color": {
+      "$type": "color",
+      "$value": "#000000"
+    },
+    "Primary": {
+      "$type": "color",
+      "$value": "#faf8f6"
+    },
+    "Secondary": {
+      "$type": "color",
+      "$value": "#9a9ea4"
+    },
+    "link": {
+      "$type": "color",
+      "$value": "#38bdf8"
+    }
+  }
+}

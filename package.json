@@ -1,0 +1,13 @@
+{
+  "name": "intern-2026-design-system",
+  "private": true,
+  "license": "MIT",
+  "workspaces": [
+    "packages/*"
+  ],
+  "scripts": {
+    "build": "yarn workspace @trinetra/design-tokens build && yarn workspace @trinetra/design-system build",
+    "storybook": "yarn workspace @trinetra/design-system storybook",
+    "clean": "rm -rf packages/*/dist packages/*/build"
+  }
+}

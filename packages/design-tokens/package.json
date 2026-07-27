@@ -1,0 +1,27 @@
+{
+  "name": "@trinetra/design-tokens",
+  "version": "1.0.0",
+  "description": "Design tokens generated from Figma using Style Dictionary",
+  "license": "MIT",
+  "type": "module",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "author": "Suresh Kumar<suresh@ciroos.ai>",
+  "files": [
+    "dist",
+    "tokens"
+  ],
+  "scripts": {
+    "build": "npm run build:tokens && npm run build:lib",
+    "build:tokens": "style-dictionary build --config style-dictionary.config.mjs",
+    "build:lib": "tsc --build --force",
+    "watch": "npm run build:tokens && tsc -w",
+    "clean": "rm -rf dist && rm -rf build"
+  },
+  "dependencies": {},
+  "devDependencies": {
+    "style-dictionary": "^5.1.1",
+    "typescript": "^4.9.0",
+    "@types/node": "^25.9.3"
+  }
+}

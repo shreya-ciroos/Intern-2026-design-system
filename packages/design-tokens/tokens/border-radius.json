@@ -1,0 +1,12 @@
+{
+  "borderRadius": {
+    "none": { "$type": "borderRadius", "$value": "0px" },
+    "sm": { "$type": "borderRadius", "$value": "2px" },
+    "md": { "$type": "borderRadius", "$value": "4px" },
+    "lg": { "$type": "borderRadius", "$value": "8px" },
+    "xl": { "$type": "borderRadius", "$value": "12px" },
+    "2xl": { "$type": "borderRadius", "$value": "16px" },
+    "pill": { "$type": "borderRadius", "$value": "9999px" },
+    "circle": { "$type": "borderRadius", "$value": "50%" }
+  }
+}

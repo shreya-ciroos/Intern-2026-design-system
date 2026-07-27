@@ -1,0 +1,164 @@
+{
+  "typography": {
+    "h1": {
+      "regular": {
+        "fontFamily": { "$type": "string", "$value": "Poppins" },
+        "fontSize": { "$type": "dimension", "$value": "32px" },
+        "fontWeight": { "$type": "number", "$value": 400 },
+        "lineHeight": { "$type": "dimension", "$value": "36px" }
+      },
+      "medium": {
+        "fontFamily": { "$type": "string", "$value": "Poppins" },
+        "fontSize": { "$type": "dimension", "$value": "32px" },
+        "fontWeight": { "$type": "number", "$value": 500 },
+        "lineHeight": { "$type": "dimension", "$value": "36px" }
+      },
+      "mediumBold": {
+        "fontFamily": { "$type": "string", "$value": "Poppins" },
+        "fontSize": { "$type": "dimension", "$value": "32px" },
+        "fontWeight": { "$type": "number", "$value": 700 },
+        "lineHeight": { "$type": "dimension", "$value": "36px" }
+      }
+    },
+    "h2": {
+      "regular": {
+        "fontFamily": { "$type": "string", "$value": "Poppins" },
+        "fontSize": { "$type": "dimension", "$value": "28px" },
+        "fontWeight": { "$type": "number", "$value": 400 },
+        "lineHeight": { "$type": "dimension", "$value": "32px" }
+      },
+      "medium": {
+        "fontFamily": { "$type": "string", "$value": "Poppins" },
+        "fontSize": { "$type": "dimension", "$value": "28px" },
+        "fontWeight": { "$type": "number", "$value": 500 },
+        "lineHeight": { "$type": "dimension", "$value": "32px" }
+      },
+      "mediumBold": {
+        "fontFamily": { "$type": "string", "$value": "Poppins" },
+        "fontSize": { "$type": "dimension", "$value": "28px" },
+        "fontWeight": { "$type": "number", "$value": 700 },
+        "lineHeight": { "$type": "dimension", "$value": "32px" }
+      }
+    },
+    "h3": {
+      "regular": {
+        "fontFamily": { "$type": "string", "$value": "Poppins" },
+        "fontSize": { "$type": "dimension", "$value": "24px" },
+        "fontWeight": { "$type": "number", "$value": 400 },
+        "lineHeight": { "$type": "dimension", "$value": "28px" }
+      },
+      "medium": {
+        "fontFamily": { "$type": "string", "$value": "Poppins" },
+        "fontSize": { "$type": "dimension", "$value": "24px" },
+        "fontWeight": { "$type": "number", "$value": 500 },
+        "lineHeight": { "$type": "dimension", "$value": "28px" }
+      },
+      "mediumBold": {
+        "fontFamily": { "$type": "string", "$value": "Poppins" },
+        "fontSize": { "$type": "dimension", "$value": "24px" },
+        "fontWeight": { "$type": "number", "$value": 700 },
+        "lineHeight": { "$type": "dimension", "$value": "28px" }
+      }
+    },
+    "h4": {
+      "regular": {
+        "fontFamily": { "$type": "string", "$value": "Poppins" },
+        "fontSize": { "$type": "dimension", "$value": "20px" },
+        "fontWeight": { "$type": "number", "$value": 400 },
+        "lineHeight": { "$type": "dimension", "$value": "24px" }
+      },
+      "medium": {
+        "fontFamily": { "$type": "string", "$value": "Poppins" },
+        "fontSize": { "$type": "dimension", "$value": "20px" },
+        "fontWeight": { "$type": "number", "$value": 500 },
+        "lineHeight": { "$type": "dimension", "$value": "24px" }
+      },
+      "mediumBold": {
+        "fontFamily": { "$type": "string", "$value": "Poppins" },
+        "fontSize": { "$type": "dimension", "$value": "20px" },
+        "fontWeight": { "$type": "number", "$value": 700 },
+        "lineHeight": { "$type": "dimension", "$value": "24px" }
+      }
+    },
+    "title1": {
+      "regular": {
+        "fontFamily": { "$type": "string", "$value": "Poppins" },
+        "fontSize": { "$type": "dimension", "$value": "16px" },
+        "fontWeight": { "$type": "number", "$value": 400 },
+        "lineHeight": { "$type": "dimension", "$value": "20px" }
+      },
+      "medium": {
+        "fontFamily": { "$type": "string", "$value": "Poppins" },
+        "fontSize": { "$type": "dimension", "$value": "16px" },
+        "fontWeight": { "$type": "number", "$value": 500 },
+        "lineHeight": { "$type": "dimension", "$value": "20px" }
+      },
+      "mediumBold": {
+        "fontFamily": { "$type": "string", "$value": "Poppins" },
+        "fontSize": { "$type": "dimension", "$value": "16px" },
+        "fontWeight": { "$type": "number", "$value": 700 },
+        "lineHeight": { "$type": "dimension", "$value": "20px" }
+      }
+    },
+    "title2": {
+      "regular": {
+        "fontFamily": { "$type": "string", "$value": "Poppins" },
+        "fontSize": { "$type": "dimension", "$value": "14px" },
+        "fontWeight": { "$type": "number", "$value": 400 },
+        "lineHeight": { "$type": "dimension", "$value": "20px" }
+      },
+      "medium": {
+        "fontFamily": { "$type": "string", "$value": "Poppins" },
+        "fontSize": { "$type": "dimension", "$value": "14px" },
+        "fontWeight": { "$type": "number", "$value": 500 },
+        "lineHeight": { "$type": "dimension", "$value": "20px" }
+      },
+      "mediumBold": {
+        "fontFamily": { "$type": "string", "$value": "Poppins" },
+        "fontSize": { "$type": "dimension", "$value": "14px" },
+        "fontWeight": { "$type": "number", "$value": 700 },
+        "lineHeight": { "$type": "dimension", "$value": "20px" }
+      }
+    },
+    "small": {
+      "regular": {
+        "fontFamily": { "$type": "string", "$value": "Poppins" },
+        "fontSize": { "$type": "dimension", "$value": "12px" },
+        "fontWeight": { "$type": "number", "$value": 400 },
+        "lineHeight": { "$type": "dimension", "$value": "16px" }
+      },
+      "medium": {
+        "fontFamily": { "$type": "string", "$value": "Poppins" },
+        "fontSize": { "$type": "dimension", "$value": "12px" },
+        "fontWeight": { "$type": "number", "$value": 500 },
+        "lineHeight": { "$type": "dimension", "$value": "16px" }
+      },
+      "mediumBold": {
+        "fontFamily": { "$type": "string", "$value": "Poppins" },
+        "fontSize": { "$type": "dimension", "$value": "12px" },
+        "fontWeight": { "$type": "number", "$value": 700 },
+        "lineHeight": { "$type": "dimension", "$value": "16px" }
+      }
+    },
+    "micro": {
+      "regular": {
+        "fontFamily": { "$type": "string", "$value": "Poppins" },
+        "fontSize": { "$type": "dimension", "$value": "10px" },
+        "fontWeight": { "$type": "number", "$value": 400 },
+        "lineHeight": { "$type": "dimension", "$value": "14px" }
+      },
+      "medium": {
+        "fontFamily": { "$type": "string", "$value": "Poppins" },
+        "fontSize": { "$type": "dimension", "$value": "10px" },
+        "fontWeight": { "$type": "number", "$value": 500 },
+        "lineHeight": { "$type": "dimension", "$value": "14px" }
+      },
+      "mediumBold": {
+        "fontFamily": { "$type": "string", "$value": "Poppins" },
+        "fontSize": { "$type": "dimension", "$value": "10px" },
+        "fontWeight": { "$type": "number", "$value": 700 },
+        "lineHeight": { "$type": "dimension", "$value": "14px" }
+      }
+    }
+  }
+}

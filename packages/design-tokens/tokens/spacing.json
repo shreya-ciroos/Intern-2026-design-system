@@ -1,0 +1,52 @@
+{
+  "spacing": {
+    "xs": {
+      "$type": "spacing",
+      "$value": "4px"
+    },
+    "sm": {
+      "$type": "spacing",
+      "$value": "8px"
+    },
+    "custom12": {
+      "$type": "spacing",
+      "$value": "12px"
+    },
+    "md": {
+      "$type": "spacing",
+      "$value": "16px"
+    },
+    "custom20": {
+      "$type": "spacing",
+      "$value": "20px"
+    },
+    "lg": {
+      "$type": "spacing",
+      "$value": "24px"
+    },
+    "xl": {
+      "$type": "spacing",
+      "$value": "32px"
+    },
+    "xxl": {
+      "$type": "spacing",
+      "$value": "40px"
+    },
+    "xxxl": {
+      "$type": "spacing",
+      "$value": "64px"
+    },
+    "custom2": {
+      "$type": "spacing",
+      "$value": "2px"
+    },
+    "custom6": {
+      "$type": "spacing",
+      "$value": "6px"
+    },
+    "custom24": {
+      "$type": "spacing",
+      "$value": "24px"
+    }
+  }
+}
