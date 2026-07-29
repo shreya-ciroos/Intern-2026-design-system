@@ -75,8 +75,8 @@ const columns: DataTableColumn<ExampleData>[] = [
       <span
         className={`inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium ${
           row.original.status === 'active'
-            ? 'bg-green-100 text-green-800 dark:bg-green-800 dark:text-green-100'
-            : 'bg-red-100 text-red-800 dark:bg-red-800 dark:text-red-100'
+            ? 'bg-[var(--color-other-success-bg)] text-[var(--color-other-success)]'
+            : 'bg-[var(--color-other-destructive)]/20 text-[var(--color-other-destructive)]'
         }`}
       >
         {row.original.status}
@@ -106,10 +106,10 @@ export const DataTableExample: React.FC = () => {
   return (
     <div className="p-6 space-y-4">
       <div>
-        <h2 className="text-2xl font-bold text-gray-900 dark:text-gray-100 mb-2">
+        <h2 className="text-2xl font-bold text-[var(--color-text-primary)] mb-2">
           DataTable Example
         </h2>
-        <p className="text-gray-600 dark:text-gray-400 mb-4">
+        <p className="text-[var(--color-text-secondary)] mb-4">
           This is a fully-featured data table with sorting and column resizing capabilities.
         </p>
       </div>
@@ -123,9 +123,9 @@ export const DataTableExample: React.FC = () => {
         className="shadow-lg"
       />
 
-      <div className="mt-6 p-4 bg-gray-50 dark:bg-gray-800 rounded-lg">
-        <h3 className="text-lg font-semibold text-gray-900 dark:text-gray-100 mb-2">Features:</h3>
-        <ul className="list-disc list-inside space-y-1 text-gray-700 dark:text-gray-300">
+      <div className="mt-6 p-4 bg-[var(--color-card-card-2)] rounded-lg">
+        <h3 className="text-lg font-semibold text-[var(--color-text-primary)] mb-2">Features:</h3>
+        <ul className="list-disc list-inside space-y-1 text-[var(--color-text-secondary)]">
           <li>Column sorting (click on column headers)</li>
           <li>Column resizing (drag the right edge of columns)</li>
           <li>Custom cell rendering</li>
