@@ -16,10 +16,10 @@ const circularProgressVariants = cva(
       color: {
         primary: 'text-[var(--color-accent-primary)]',
         secondary: 'text-[var(--color-text-secondary)]',
-        success: 'text-green-600',
-        warning: 'text-yellow-600',
-        error: 'text-red-600',
-        info: 'text-blue-600',
+        success: 'text-[var(--color-other-success)]',
+        warning: 'text-[var(--color-other-warning)]',
+        error: 'text-[var(--color-other-destructive)]',
+        info: 'text-[var(--color-other-info)]',
       },
     },
     defaultVariants: {

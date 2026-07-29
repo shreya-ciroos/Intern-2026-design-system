@@ -43,7 +43,7 @@ export const CopyCellButton: React.FC<CopyCellButtonProps> = ({ text, label }) =
         data-test-id="copy-button"
       >
         {copied ? (
-          <Check size={14} className="text-green-600" />
+          <Check size={14} className="text-[var(--color-other-success)]" />
         ) : (
           <Copy
             size={14}
