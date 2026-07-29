@@ -79,7 +79,7 @@ export const Markdown: React.FC<MarkdownProps> = ({
             marginTop: '8px',
             background: 'none',
             border: 'none',
-            color: '#007bff',
+            color: 'var(--color-text-link)',
             cursor: 'pointer',
             fontSize: '0.875rem',
             padding: 0,

@@ -8,15 +8,15 @@ import { TailwindTooltip } from '../TailwindTooltip/TailwindTooltip';
 const chipVariants = cva('inline-flex items-center font-medium border', {
   variants: {
     variant: {
-      warning: 'bg-[#F5B324] text-black border-[#F5B324]',
+      warning: 'bg-[var(--color-other-warning)] text-black border-[var(--color-other-warning)]',
       info: 'bg-[var(--color-other-info)]/5 text-[var(--color-other-info)] border-[var(--color-other-info)]/50',
       alert:
         'bg-[var(--color-accent-primary-2)]/12 text-[var(--color-accent-primary-2)] border-[var(--color-accent-primary-2)]/30',
-      tag: 'bg-[#474747]/20 text-[var(--color-text-primary)] border-[#474747]/20',
-      critical: 'bg-[#CD1A1A] text-white border-[#CD1A1A]',
+      tag: 'bg-[var(--color-card-card-3)]/20 text-[var(--color-text-primary)] border-[var(--color-card-card-3)]/20',
+      critical: 'bg-[var(--color-other-destructive)] text-white border-[var(--color-other-destructive)]',
       high: 'bg-[var(--color-other-destructive)] text-white border-[var(--color-other-destructive)]',
-      medium: 'bg-[var(--color-agents-k8s)] text-white border-[#326CE5]',
-      low: 'bg-[var(--color-agents-metricagent)] text-white border-[#2E7D9A]',
+      medium: 'bg-[var(--color-agents-k8s)] text-white border-[var(--color-agents-k8s)]',
+      low: 'bg-[var(--color-agents-metricagent)] text-white border-[var(--color-agents-metricagent)]',
       success:
         'bg-[var(--color-other-success)]/5 text-[var(--color-other-success)] border-[var(--color-other-success)]/50',
       rcaagent:
@@ -27,7 +27,7 @@ const chipVariants = cva('inline-flex items-center font-medium border', {
         'bg-[var(--color-agents-loadbalanceragent)] text-[var(--color-text-button)] border-[var(--color-agents-loadbalanceragent)]',
       awsagent:
         'bg-[var(--color-agents-aws)]/10 text-[var(--color-agents-aws)] border-[var(--color-agents-aws)]/50',
-      auditagent: 'bg-[#00695C] text-[var(--color-text-button)] border-[#00695C]',
+      auditagent: 'bg-[var(--color-agents-audit)] text-[var(--color-text-button)] border-[var(--color-agents-audit)]',
       // tag: 'bg-[var(--color-card-card)]/5 border-[var(--color-card-card-2)]',
       k8sagent:
         'bg-[var(--color-agents-k8s)] text-[var(--color-text-button)] border-[var(--color-agents-k8s)]',
@@ -37,9 +37,9 @@ const chipVariants = cva('inline-flex items-center font-medium border', {
         'bg-[var(--color-other-info)] text-[var(--color-text-button)] border-[var(--color-other-info)]',
       reporter:
         'bg-[var(--color-other-info)] text-[var(--color-text-button)] border-[var(--color-other-info)]',
-      kgraphagent: 'bg-[#1E8449] text-[var(--color-text-button)] border-[#1E8449]',
-      metricagent: 'bg-[#2E7D9A] text-[var(--color-text-button)] border-[#2E7D9A]',
-      gcpagent: 'bg-[#2E7D9A] text-[var(--color-text-button)] border-[#2E7D9A]',
+            kgraphagent: 'bg-[var(--color-agents-kgraphagent)] text-[var(--color-text-button)] border-[var(--color-agents-kgraphagent)]',
+metricagent: 'bg-[var(--color-agents-metricagent)] text-[var(--color-text-button)] border-[var(--color-agents-metricagent)]',
+      gcpagent: 'bg-[var(--color-other-queued)] text-[var(--color-text-button)] border-[var(--color-other-queued)]',
       link: 'bg-[var(--color-text-link)]/20 text-[var(--color-text-button)] border-[var(--color-text-link)]',
     },
     size: {

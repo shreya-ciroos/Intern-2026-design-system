@@ -3,7 +3,7 @@ import { cva, type VariantProps } from 'class-variance-authority';
 import { cn } from '@/lib/utils';
 import { Text } from '@/components';
 
-const progressBarVariants = cva('relative overflow-hidden rounded-full bg-[#fff]', {
+const progressBarVariants = cva('relative overflow-hidden rounded-full bg-[var(--color-card-card)]', {
   variants: {
     size: {
       xs: 'h-1',
