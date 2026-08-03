@@ -45,3 +45,25 @@ export const Disabled: Story = {
   args: { ...base, disabled: true },
   render: (args) => <SelectStory key={String(args.value)} {...args} />,
 };
+
+const searchableOptions = [
+  { value: 'alert-severity', label: 'Alert Severity' },
+  { value: 'alert-status', label: 'Alert Status' },
+  { value: 'alert-source', label: 'Alert Source' },
+  { value: 'alert-source-type', label: 'Alert Source Type' },
+  { value: 'cloud-account', label: 'Cloud Account' },
+  { value: 'cluster', label: 'Cluster' },
+  { value: 'investigation-status', label: 'Investigation Status' },
+];
+
+export const WithSearch: Story = {
+  args: {
+    label: 'Filter by',
+    value: 'alert-severity',
+    options: searchableOptions,
+    searchable: true,
+    searchPlaceholder: 'Type to search or filter',
+    onChange: () => {},
+  },
+  render: (args) => <SelectStory key={String(args.value)} {...args} />,
+};
