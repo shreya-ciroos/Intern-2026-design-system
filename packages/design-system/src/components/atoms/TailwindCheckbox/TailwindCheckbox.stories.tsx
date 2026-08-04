@@ -35,3 +35,7 @@ export const Indeterminate: Story = {
   render: (args) => <IndeterminateStory key={String(args.checked)} {...args} />,
 };
 export const Disabled: Story = { args: { label: 'Disabled', disabled: true } };
+
+export const CheckedDisabled: Story = {
+  args: { label: 'Checked and disabled', checked: true, disabled: true },
+};
