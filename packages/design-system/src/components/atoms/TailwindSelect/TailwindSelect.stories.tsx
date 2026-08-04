@@ -46,11 +46,6 @@ export const Disabled: Story = {
   render: (args) => <SelectStory key={String(args.value)} {...args} />,
 };
 
-export const SelectedDisabled: Story = {
-  args: { ...base, value: 'closed', disabled: true },
-  render: (args) => <SelectStory key={String(args.value)} {...args} />,
-};
-
 const searchableOptions = [
   { value: 'alert-severity', label: 'Alert Severity' },
   { value: 'alert-status', label: 'Alert Status' },
@@ -72,4 +67,3 @@ export const WithSearch: Story = {
   },
   render: (args) => <SelectStory key={String(args.value)} {...args} />,
 };
-
