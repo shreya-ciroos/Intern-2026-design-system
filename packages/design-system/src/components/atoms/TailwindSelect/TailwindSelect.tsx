@@ -1,6 +1,6 @@
 import * as React from 'react';
 import * as SelectPrimitive from '@radix-ui/react-select';
-import { Check, ChevronDown, ChevronUp } from 'lucide-react';
+import { Check, ChevronDown, ChevronUp, Search } from 'lucide-react';
 import { cn } from '@/lib/utils';
 import { Text } from '../Text';
 
@@ -139,6 +139,32 @@ const TailwindSelectSeparator = React.forwardRef<
 ));
 TailwindSelectSeparator.displayName = SelectPrimitive.Separator.displayName;
 
+// Search input rendered at the top of the dropdown content when `searchable` is set.
+// stopPropagation on keydown prevents Radix Select's built-in typeahead from
+// hijacking keystrokes meant for this input.
+const TailwindSelectSearchInput = React.forwardRef<
+  HTMLInputElement,
+  React.InputHTMLAttributes<HTMLInputElement>
+>(({ className, ...props }, ref) => (
+  <div className="relative mb-1 px-1">
+    <Search className="pointer-events-none absolute left-3 top-1/2 h-3.5 w-3.5 -translate-y-1/2 opacity-50" />
+    <input
+      ref={ref}
+      className={cn(
+        'w-full rounded-sm border border-[var(--color-border-border)] bg-[var(--color-card-card)] py-1.5 pl-8 pr-2 text-sm outline-none placeholder:text-[var(--color-text-secondary)]',
+        className
+      )}
+      onKeyDown={(event) => {
+        if (event.key !== 'Escape') {
+          event.stopPropagation();
+        }
+      }}
+      {...props}
+    />
+  </div>
+));
+TailwindSelectSearchInput.displayName = 'TailwindSelectSearchInput';
+
 // Wrapper component that provides MUI Dropdown API compatibility
 export interface TailwindDropdownProps {
   label?: string;
@@ -151,6 +177,10 @@ export interface TailwindDropdownProps {
   className?: string;
   placeholder?: string;
   contentClassName?: string;
+  /** Renders a search input at the top of the dropdown that filters options as you type. */
+  searchable?: boolean;
+  /** Placeholder for the search input. Defaults to "Search...". */
+  searchPlaceholder?: string;
 }
 
 const TailwindDropdown = React.forwardRef<HTMLButtonElement, TailwindDropdownProps>(
@@ -166,12 +196,22 @@ const TailwindDropdown = React.forwardRef<HTMLButtonElement, TailwindDropdownPro
       className,
       placeholder,
       contentClassName,
+      searchable = false,
+      searchPlaceholder = 'Search...',
       ...props
     },
     ref
   ) => {
+    const [searchTerm, setSearchTerm] = React.useState('');
+
     const handleValueChange = (newValue: string) => {
       onChange({ target: { value: newValue } });
+    };
+
+    const handleOpenChange = (open: boolean) => {
+      if (!open) {
+        setSearchTerm('');
+      }
     };
 
     const triggerClasses = cn(
@@ -180,12 +220,23 @@ const TailwindDropdown = React.forwardRef<HTMLButtonElement, TailwindDropdownPro
       className
     );
 
+    const filteredOptions = React.useMemo(() => {
+      if (!searchable || !searchTerm.trim()) return options;
+      const lower = searchTerm.toLowerCase();
+      return options.filter((option) => option.label.toLowerCase().includes(lower));
+    }, [options, searchTerm, searchable]);
+
     return (
       <div className="flex flex-col gap-1.5">
         {label && (
           <label className="text-sm font-medium text-[var(--color-text-primary)]">{label}</label>
         )}
-        <TailwindSelect value={value} onValueChange={handleValueChange} disabled={disabled}>
+        <TailwindSelect
+          value={value}
+          onValueChange={handleValueChange}
+          disabled={disabled}
+          onOpenChange={handleOpenChange}
+        >
           <TailwindSelectTrigger ref={ref} className={triggerClasses} {...props}>
             {displayValue ? (
               <Text className="block truncate">{displayValue}</Text>
@@ -194,11 +245,25 @@ const TailwindDropdown = React.forwardRef<HTMLButtonElement, TailwindDropdownPro
             )}
           </TailwindSelectTrigger>
           <TailwindSelectContent className={contentClassName}>
-            {options.map((option) => (
-              <TailwindSelectItem key={option.value} value={option.value}>
-                {option.label}
-              </TailwindSelectItem>
-            ))}
+            {searchable && (
+              <TailwindSelectSearchInput
+                value={searchTerm}
+                placeholder={searchPlaceholder}
+                onChange={(event) => setSearchTerm(event.target.value)}
+                autoFocus
+              />
+            )}
+            {filteredOptions.length === 0 ? (
+              <div className="px-3 py-2 text-sm text-[var(--color-text-secondary)]">
+                No results found
+              </div>
+            ) : (
+              filteredOptions.map((option) => (
+                <TailwindSelectItem key={option.value} value={option.value}>
+                  {option.label}
+                </TailwindSelectItem>
+              ))
+            )}
           </TailwindSelectContent>
         </TailwindSelect>
       </div>
@@ -219,5 +284,6 @@ export {
   TailwindSelectSeparator,
   TailwindSelectScrollUpButton,
   TailwindSelectScrollDownButton,
+  TailwindSelectSearchInput,
   TailwindDropdown,
 };
